@@ -60,10 +60,10 @@ The assignment's addressing examples identify a private network using `10.3.45.0
 
 Evidence:
 - [EC2 AMIs](assets/screenshot/aws-ec2-ami-images.png)
-- [Running EC2 instances](assets/screenshots/aws-ec2-running-instances.png)
-- [VPC route table](assets/screenshots/aws-vpc-route-table.png)
-- [Security-group rule overview](assets/screenshots/aws-security-group-inbound-rules-overview.png)
-- [Security-group rule details](assets/screenshots/aws-security-group-rule-details.png)
+- [Running EC2 instances](assets/screenshot/aws-ec2-running-instances.png)
+- [VPC route table](assets/screenshot/aws-vpc-route-table.png)
+- [Security-group rule overview](assets/screenshot/aws-security-group-inbound-rules-overview.png)
+- [Security-group rule details](assets/screenshot/aws-security-group-rule-details.png)
 
 ### 2. Linux web-server configuration
 
@@ -72,8 +72,8 @@ The project instructions describe installing and configuring Apache and PHP on t
 Apache log output is also shown, providing evidence of service activity and a practical way to observe incoming requests.
 
 Evidence:
-- [Web-root and symlink inspection](assets/screenshots/linux-web-root-and-symlink-inspection.jpeg)
-- [Apache log output](assets/screenshots/apache-web-server-log-output.jpeg)
+- [Web-root and symlink inspection](assets/screenshot/linux-web-root-and-symlink-inspection.jpeg)
+- [Apache log output](assets/screenshot/apache-web-server-log-output.jpeg)
 
 ### 3. Roundcube and MariaDB
 
@@ -82,9 +82,9 @@ The assignment material documents the Roundcube installer workflow: environment 
 The installer screenshots show successful checks for required PHP extensions and database connectivity, along with SMTP and IMAP test configuration. A browser screenshot shows the Roundcube login page. The supplied evidence also includes a certificate-details page for the webmail hostname.
 
 Evidence:
-- [Roundcube environment check](assets/screenshots/roundcube-installer-environment-check.jpeg)
-- [Roundcube configuration](assets/screenshots/roundcube-installer-configuration.jpeg)
-- [MariaDB database and user setup](assets/screenshots/mariadb-roundcube-database-and-user-setup.jpeg)
+- [Roundcube environment check](assets/screenshot/roundcube-installer-environment-check.jpeg)
+- [Roundcube configuration](assets/screenshot/roundcube-installer-configuration.jpeg)
+- [MariaDB database and user setup](assets/screenshot/mariadb-roundcube-database-and-user-setup.jpeg)
 - [Roundcube service/login page](assets/screenshots/roundcube-webmail-login-and-installer-warning.jpeg)
 - [TLS certificate details](assets/screenshots/webmail-tls-certificate-details.jpeg)
 - [SMTP/IMAP installer validation](assets/screenshots/roundcube-installer-smtp-imap-validation.jpeg)
