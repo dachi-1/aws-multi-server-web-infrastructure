@@ -1,4 +1,5 @@
 ![AWS Multi-Server Infrastructure Project](assets/aws-project-thumbnail.png)
+**Fig1 http://wiki.littlesvr.ca/wiki/OPS345_Assignment_1**
 # AWS-Based Multi-Server Web Infrastructure, Network Security & Traffic Distribution
 
 > **Portfolio project | AWS Academy | Amazon EC2 | VPC | Linux | Apache | iptables | Python**
