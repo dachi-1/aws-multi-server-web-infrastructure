@@ -59,7 +59,7 @@ The AWS console evidence includes an EC2 AMI listing, a view of running instance
 The assignment's addressing examples identify a private network using `10.3.45.0/24`, with web-server addresses including `10.3.45.11`, `10.3.45.21`, `10.3.45.22`, and `10.3.45.23`. Treat these as lab-specific example addresses, not reusable production values.
 
 Evidence:
-- [EC2 AMIs](assets/screenshots/aws-ec2-ami-images.png)
+- [EC2 AMIs](assets/screenshot/aws-ec2-ami-images.png)
 - [Running EC2 instances](assets/screenshots/aws-ec2-running-instances.png)
 - [VPC route table](assets/screenshots/aws-vpc-route-table.png)
 - [Security-group rule overview](assets/screenshots/aws-security-group-inbound-rules-overview.png)
