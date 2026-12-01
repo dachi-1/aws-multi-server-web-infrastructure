@@ -1,3 +1,4 @@
+![AWS Multi-Server Infrastructure Project](assets/aws-project-thumbnail.png)
 # AWS-Based Multi-Server Web Infrastructure, Network Security & Traffic Distribution
 
 > **Portfolio project | AWS Academy | Amazon EC2 | VPC | Linux | Apache | iptables | Python**
