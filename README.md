@@ -181,4 +181,4 @@ Suggested skills:
 - The supplied screenshots do not establish production hardening, monitoring, backup/restore, autoscaling, or high availability.
 
 
-Credit go to Andrew Smith the designer of this project.
+Credit goes to Andrew Smith the designer of this project.
