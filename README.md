@@ -85,9 +85,9 @@ Evidence:
 - [Roundcube environment check](assets/screenshot/roundcube-installer-environment-check.jpeg)
 - [Roundcube configuration](assets/screenshot/roundcube-installer-configuration.jpeg)
 - [MariaDB database and user setup](assets/screenshot/mariadb-roundcube-database-and-user-setup.jpeg)
-- [Roundcube service/login page](assets/screenshots/roundcube-webmail-login-and-installer-warning.jpeg)
-- [TLS certificate details](assets/screenshots/webmail-tls-certificate-details.jpeg)
-- [SMTP/IMAP installer validation](assets/screenshots/roundcube-installer-smtp-imap-validation.jpeg)
+- [Roundcube service/login page](assets/screenshot/roundcube-webmail-login-and-installer-warning.jpeg)
+- [TLS certificate details](assets/screenshot/roundcube-webmail-login-and-installer-warning.jpeg)
+- [SMTP/IMAP installer validation](assets/screenshot/roundcube-installer-smtp-imap-validation.jpeg)
 
 **Security note:** the source screenshot shows an installer-access warning. In a production deployment, the installer directory must be removed or access-disabled after setup, and the application must be configured and tested with valid TLS and secure credentials. The screenshots are lab evidence, not a production security certification.
 
@@ -98,8 +98,8 @@ The assignment instructions describe generating an SSH key dedicated to web-cont
 This is a useful demonstration of Linux administration and secure automation. The documentation does not claim that every scheduled synchronization cycle was independently verified unless supported by the supplied evidence.
 
 Evidence:
-- [SSH access validation](assets/screenshots/linux-ssh-access-validation-followup.png)
-- [SSH key and instance access](assets/screenshots/linux-ssh-key-and-instance-access-validation.png)
+- [SSH access validation](assets/screenshot/linux-ssh-access-validation-followup.png)
+- [SSH key and instance access](assets/screenshot/linux-ssh-key-and-instance-access-validation.png)
 
 ### 5. iptables-based HTTP traffic distribution
 
@@ -110,7 +110,7 @@ The assignment then extends the design to four web servers and instructs the stu
 The relevant concept is **destination NAT (DNAT)**: the forwarding host changes the destination address of matching inbound HTTP packets so that they reach a backend web server.
 
 Evidence:
-- [iptables NAT and firewall rules](assets/screenshots/linux-iptables-nat-and-firewall-rules.png)
+- [iptables NAT and firewall rules](assets/screenshot/linux-iptables-nat-and-firewall-rules.png)
 
 ### 6. Python request test and validation
 
@@ -119,8 +119,8 @@ The assignment provides a Python 3 script pattern that repeatedly invokes `curl`
 This test is useful for observing distribution over a sequence of requests. It is not a formal performance benchmark: it does not establish throughput, latency under load, concurrency limits, failover behaviour, or production capacity.
 
 Evidence:
-- [Python load-test script](assets/screenshots/python-load-test-script-configuration.png)
-- [Python test results](assets/screenshots/python-load-test-results.png)
+- [Python load-test script](assets/screenshot/python-load-test-script-configuration.png)
+- [Python test results](assets/screenshot/python-load-test-results.png)
 
 ## Validation evidence
 
