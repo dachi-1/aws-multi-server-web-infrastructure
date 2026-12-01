@@ -6,11 +6,11 @@
 
 ## Project overview
 
-This project documents the deployment and validation of a small multi-server web environment in an AWS Academy lab. The environment uses Linux-based Amazon EC2 instances, VPC networking, security groups, Apache web services, Linux firewall/NAT rules, and a Python request-generation script to explore how HTTP requests can be distributed across multiple web servers.
+This project documents the deployment and validation of a small multi-server web environment in an AWS Academy lab. The environment uses Linux-based Amazon EC2 instances, VPC networking, security groups, Apache web services, Linux firewall/NAT rules and a Python request-generation script to explore how HTTP requests can be distributed across multiple web servers.
 
 The accompanying assignment material also covers webmail deployment with Roundcube, a MariaDB database, TLS certificate inspection, and synchronization of web content between server instances using SSH and `rsync`.
 
-The work demonstrates practical cloud infrastructure and systems-administration skills: provisioning compute resources, understanding network paths, controlling access, configuring Linux services, inspecting logs, and validating application behaviour.
+The work demonstrates practical cloud infrastructure and systems-administration skills: provisioning compute resources, understanding network paths, controlling access, configuring Linux services, inspecting logs and validating application behaviour.
 
 ## Objectives
 
@@ -56,9 +56,9 @@ The assignment's architecture overview shows a client/browser reaching a router 
 
 ### 1. Cloud compute and network setup
 
-The AWS console evidence includes an EC2 AMI listing, a view of running instances, a VPC route table, and security-group rule views. These screens support that multiple EC2 instances and associated network/security resources were present in the lab.
+The AWS console evidence includes an EC2 AMI listing, a view of running instances, a VPC route table and security-group rule views. These screens support that multiple EC2 instances and associated network/security resources were present in the lab.
 
-The assignment's addressing examples identify a private network using `10.3.45.0/24`, with web-server addresses including `10.3.45.11`, `10.3.45.21`, `10.3.45.22`, and `10.3.45.23`. Treat these as lab-specific example addresses, not reusable production values.
+The assignment's addressing examples identify a private network using `10.3.45.0/24`, with web-server addresses including `10.3.45.11`, `10.3.45.21`, `10.3.45.22` and `10.3.45.23`. Treat these as lab-specific example addresses, not reusable production values.
 
 Evidence:
 - [EC2 AMIs](assets/screenshot/aws-ec2-ami-images.png)
@@ -79,7 +79,7 @@ Evidence:
 
 ### 3. Roundcube and MariaDB
 
-The assignment material documents the Roundcube installer workflow: environment checks, configuration, database setup, and SMTP/IMAP testing. A MariaDB terminal screenshot shows creation of a Roundcube database, creation of a database user, granting privileges, flushing privileges, and listing databases.
+The assignment material documents the Roundcube installer workflow: environment checks, configuration, database setup and SMTP/IMAP testing. A MariaDB terminal screenshot shows creation of a Roundcube database, creation of a database user, granting privileges, flushing privileges, and listing databases.
 
 The installer screenshots show successful checks for required PHP extensions and database connectivity, along with SMTP and IMAP test configuration. A browser screenshot shows the Roundcube login page. The supplied evidence also includes a certificate-details page for the webmail hostname.
 
@@ -116,7 +116,7 @@ Evidence:
 
 ### 6. Python request test and validation
 
-The assignment provides a Python 3 script pattern that repeatedly invokes `curl`, reads the returned page content, extracts the backend's private IP address, and counts responses by server. The supplied terminal evidence shows the script being run and hit counts printed for the primary and slave servers.
+The assignment provides a Python 3 script pattern that repeatedly invokes `curl`, reads the returned page content, extracts the backend's private IP address and counts responses by server. The supplied terminal evidence shows the script being run and hit counts printed for the primary and slave servers.
 
 This test is useful for observing distribution over a sequence of requests. It is not a formal performance benchmark: it does not establish throughput, latency under load, concurrency limits, failover behaviour, or production capacity.
 
