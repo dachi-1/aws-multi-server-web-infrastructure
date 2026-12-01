@@ -167,16 +167,6 @@ The screenshots do not provide a complete measurement report, a controlled bench
         └── ...
 ```
 
-## How to present this project
-
-Suggested LinkedIn project title:
-
-**AWS Multi-Server Web Infrastructure Deployment, Network Security & Traffic Distribution**
-
-Suggested LinkedIn description:
-
-> Built and validated a multi-server web infrastructure in an AWS Academy lab using Amazon EC2, VPC networking, security groups, and Linux administration. Configured Apache/PHP web services and a Roundcube webmail environment backed by MariaDB, explored SSH-based web-content synchronization with rsync, and implemented Linux iptables DNAT rules to distribute HTTP requests across multiple backend servers. Used Python and curl to generate repeated requests and inspect backend response counts. Documented the architecture, configurations, and validation evidence.
-
 Suggested skills:
 `Amazon EC2` · `Amazon VPC` · `Linux` · `Apache` · `iptables` · `Networking` · `MariaDB` · `Python` · `SSH` · `AWS`
 
@@ -189,6 +179,5 @@ Suggested skills:
 - The Python script validates observed backend responses; it is not a comprehensive load/performance test.
 - The supplied screenshots do not establish production hardening, monitoring, backup/restore, autoscaling, or high availability.
 
-## Before making this repository public
 
 Credit go to Andrew Smith the designer of this project.
