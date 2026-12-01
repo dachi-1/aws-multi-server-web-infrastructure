@@ -26,7 +26,7 @@ The work demonstrates practical cloud infrastructure and systems-administration 
 
 The assignment's architecture overview shows a client/browser reaching a router or traffic-forwarding host, which directs requests to a primary web server and additional web-server instances. The design also includes synchronization between web-server content directories.
 
-![Architecture overview](assets/screenshots/architecture-overview.png)
+![Architecture overview](assets/screenshot/architecture-overview.png)
 
 **Important architecture distinction:** the evidence shows a Linux host using `iptables` NAT/statistic rules for request distribution. It does **not** show an AWS Elastic Load Balancing service being deployed. This README therefore describes the mechanism as *iptables-based traffic distribution*, not an AWS-managed load balancer.
 
